@@ -1,0 +1,80 @@
+# ----------------------------------------
+# OS FILES
+# ----------------------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------------------
+# TERRAFORM FILES
+# ----------------------------------------
+# Local terraform state
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform variables (sensitive)
+*.tfvars
+*.tfvars.json
+
+# Override files created locally
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan output files
+*.plan
+plan.out
+
+# Module dependencies
+.terraform/
+.terraform.lock.hcl
+
+# ----------------------------------------
+# CREDENTIALS & SECRETS
+# ----------------------------------------
+# AWS Credentials (NEVER COMMIT THESE)
+.aws/
+*.pem
+*.key
+
+# Local environment configs
+.env
+.env.local
+.env.*
+!env.example
+
+# ----------------------------------------
+# EDITOR / IDE FILES
+# ----------------------------------------
+# VS Code
+.vscode/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/extensions.json
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ----------------------------------------
+# LOG FILES
+# ----------------------------------------
+*.log
+logs/
+debug.log
+
+# ----------------------------------------
+# TEMP & BUILD FILES
+# ----------------------------------------
+tmp/
+temp/
+cache/
+dist/
+build/
